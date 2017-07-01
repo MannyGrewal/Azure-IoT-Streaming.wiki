@@ -59,10 +59,6 @@ d. Phone call simulator
 # How?
 
 
-App and source code can be downloaded from my Github
-
-
-
 A quick tour of the app is below
 
 
